@@ -1,0 +1,304 @@
+{
+  "main": {
+    "id": "2fc21b9f2f0589a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "75b634622840f42e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3029447204c5e264",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          },
+          {
+            "id": "44be2e8a6164a565",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "产出/URT概念清单-两篇论文.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "URT概念清单-两篇论文"
+            }
+          },
+          {
+            "id": "960d8eb98f0ae8bc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "产出/URT硬件预算与装配路径.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "URT硬件预算与装配路径"
+            }
+          },
+          {
+            "id": "cb179cfe6f3d3b7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "产出/URT全流程图.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "URT全流程图"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3ccdf6e7980f3459",
+    "type": "split",
+    "children": [
+      {
+        "id": "edc8abedf217afa7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3682ec616845a082",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b5ed7da581483415",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "de7f8538182e8cdb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "8219c5805998e8cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "12f46a1afb56194b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "053a57dbc0664d7b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "908a321730a6f9f9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b2b3b353aa15b5dd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c8c0e44fed0a0593",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "c50a17e58ec7be82",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "a26fe8779cd234ad",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1796316147641-hqty2rh",
+                      "conversationId": "conv-1796316266301-zqn10a3zr"
+                    },
+                    {
+                      "tabId": "tab-1796634484674-toav0rt",
+                      "conversationId": "conv-1796634494172-6gqvoiu17"
+                    },
+                    {
+                      "tabId": "tab-1796992890227-ryjeu9v",
+                      "conversationId": "conv-1796316266301-zqn10a3zr",
+                      "preview": true
+                    }
+                  ],
+                  "activeTabId": "tab-1796992890227-ryjeu9v",
+                  "expandedTitleTabIds": [
+                    "tab-1796316147641-hqty2rh",
+                    "tab-1796634484674-toav0rt",
+                    "tab-1796992890227-ryjeu9v"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 937.8333129882812
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "realclaudian:Open Claudian": false
+    }
+  },
+  "active": "cb179cfe6f3d3b7c",
+  "lastOpenFiles": [
+    "产出/URT全流程图提示词.md",
+    "产出/URT全流程图.md",
+    "产出/URT科研闭环图.md",
+    "产出/URT人员分工图.md",
+    "产出/URT硬件预算与装配路径.md",
+    "外脑/项目/URT.md.tmp.8316.ef623c3925ff",
+    "产出/URT六人长期分工.md",
+    "产出/URT第一周分工.md",
+    "产出/URT概念清单-两篇论文.md",
+    "产出/URT硬件预算与装配路径.md.tmp.16724.ca643c958b35",
+    "收件箱/硬件调研报告_程天佑_v2.docx",
+    "产出/URT概念清单-两篇论文.md.tmp.16724.13e783bbc18e",
+    "外脑/学习线/学习科学.md",
+    "外脑/自我/改造地图.md",
+    "产出/15分钟怎么长到1-2小时.md",
+    "产出/15分钟怎么长到1-2小时.md.tmp.21144.9aacbece8bd9",
+    "产出/下周指导-第3周.md",
+    "产出/论文精读-手套-中英对照.md",
+    "产出/新手入门手册-智能手套.md",
+    "外脑/来源/SmartTextileGlove源码.md.tmp.21144.7f9033b1a4e2",
+    "产出/论文精读-手套-中英对照.md.tmp.46024.bb8c7a44d84f",
+    "产出/论文精读-智能纺织手套-第三遍.md",
+    "外脑/来源/SmartTextileGlove源码.md.tmp.46024.bdf737a1c2de",
+    "外脑/来源/智能纺织手套.md.tmp.46024.66243d7c665f",
+    "外脑/学习线/六层判据.md",
+    "外脑/来源/SmartTextileGlove源码.md.tmp.46024.1ae6ab03eec9",
+    "产出/论文精读-智能纺织手套.md",
+    "外脑/来源/SmartTextileGlove源码.md",
+    "产出/英语学习方案.md",
+    "外脑/学习线/英语.md",
+    "外脑/来源/英语语法体系.md",
+    "外脑/来源/五天英语计划.md",
+    "外脑/来源/多语言天才.md",
+    "外脑/来源/TED英语高效学习.md",
+    "外脑/来源/罗肖尼听说篇.md",
+    "收件箱/【TED演讲：怎样学英语最高效？】.md",
+    "未命名.canvas"
+  ]
+}
